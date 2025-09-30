@@ -1,0 +1,14 @@
+{
+    "name": "pranwork",
+    "version": "1.0.0",
+    "description": "My first webpage project",
+    "main": "index.js",
+    "scripts": {
+        "start": "live-server"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    }
+}

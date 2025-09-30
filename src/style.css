@@ -1,0 +1,224 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color: #333;
+  }
+  
+  /* Header */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-caregiver {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #00695c;
+  }
+  .logo-support {
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+  }
+  
+  .btn {
+    background: #00897b;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .btn-learn-more {
+    background-color: #f4511e; /* Orange color for Learn More button */
+  }
+  
+  /* Hero Section */
+  .hero {
+    display: flex;
+    justify-content: center; /* Centered the content */
+    align-items: center;
+    gap: 5rem; /* Added space between text and image */
+    padding: 4rem 3rem;
+    background: #f9f8fe;
+  }
+  
+  .hero-text {
+    max-width: 40%;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 1rem;
+  }
+  
+  .hero-text h1 .highlight {
+    color: #00897b;
+    font-weight: bold;
+  }
+
+  .hero-text p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    color: #555;
+  }
+  
+  .hero img {
+    border-radius: 50%;
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+  }
+  
+  /* Services Section */
+  .services {
+    padding: 4rem 3rem;
+    text-align: center;
+    background: #00897b;
+    color: #fff;
+  }
+  
+  .services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .services > p {
+    max-width: 500px;
+    margin: 0 auto 2rem auto;
+  }
+  
+  .service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+  
+  .card {
+    background: #fff;
+    color: #000;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 280px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 250px;
+  }
+
+  .card-icon-placeholder {
+    width: 40px;
+    height: 40px;
+    background-color: #333; /* Placeholder for icon */
+    margin-bottom: 1rem;
+    /* In a real scenario, you'd use an <img> or icon font */
+  }
+
+  .card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+  }
+
+  .card p {
+    font-size: 1rem;
+    color: #666;
+    flex-grow: 1;
+  }
+
+  .arrow-btn-container {
+    align-self: flex-end;
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  
+  /* News Section */
+  .news {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #f9f8fe;
+  }
+  
+  .news h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .news-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+  
+  .news-card {
+    width: 400px;
+    height: 250px;
+    background: #e0e0e0;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+  }
+
+  .news-card.highlighted {
+    border: 3px solid #007bff; /* Blue border for highlighted card */
+  }
+
+  .extra-cards {
+    padding-top: 0;
+    padding-bottom: 2rem;
+  }
+
+  .pagination-dots {
+    margin-top: 2rem;
+  }
+
+  .pagination-dots span {
+    height: 10px;
+    width: 10px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+  }
+  
+  /* Footer */
+  footer {
+    background: #00897b;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+  }
+  
+  footer a {
+    color: #fff;
+    text-decoration: underline;
+  }
